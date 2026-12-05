@@ -1,0 +1,16 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# FastAPI's Depends()/Query() in argument defaults is the framework's documented pattern.
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+# The routers hold the model prompts; their lines are kept whole so the prompts read as written.
+"app/routers/*" = ["E501"]
