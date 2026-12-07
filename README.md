@@ -6,6 +6,16 @@
 
 Runs **100% free**: the AI is a local open-source model served by [Ollama](https://ollama.com). No paid API keys needed.
 
+## Screenshots
+
+From the app running on my laptop (React frontend, FastAPI backend, MongoDB and `qwen2.5:1.5b` through Ollama), right after signing up and using two of the tools.
+
+![Dashboard with recent activity and the analytics overview](docs/images/dashboard.png)
+
+| Cold email generator with A/B variants | Analytics |
+|---|---|
+| ![Email simulator](docs/images/email.png) | ![Analytics](docs/images/analytics.png) |
+
 ## Features
 
 | Module | What it does |
